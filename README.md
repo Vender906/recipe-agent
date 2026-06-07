@@ -12,9 +12,7 @@
 
 ## 📸 Preview
 
-```
 ![AI Recipe Agent Screenshot](Assets/preview.png)
-```
 
 ---
 
