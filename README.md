@@ -13,7 +13,7 @@
 ## 📸 Preview
 
 ```
-![AI Recipe Agent Screenshot](assets/preview.png)
+![AI Recipe Agent Screenshot](https://raw.githubusercontent.com/Vender906/recipe-agent/main/Assets/preview.png)
 ```
 
 ---
