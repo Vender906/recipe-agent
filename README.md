@@ -12,7 +12,9 @@
 
 ## 📸 Preview
 
-![AI Recipe Agent Screenshot](https://raw.githubusercontent.com/Vender906/recipe-agent/main/assets/preview.png)
+```
+![AI Recipe Agent Screenshot](assets/preview.png)
+```
 
 ---
 
